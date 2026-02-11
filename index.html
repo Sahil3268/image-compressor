@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Compressor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Image Compressor</h1>
+
+    
+    <section class="uploader">
+      <div id="dropArea" class="drop">
+        Drop image here or click to select
+      </div>
+      <input type="file" id="fileInput" accept="image/*" />
+    </section>
+
+    
+    <section class="controls">
+      <label>Format:
+        <select id="formatSelect">
+          <option value="image/jpeg">JPEG (best compression)</option>
+          <option value="image/webp">WebP (modern)</option>
+          <option value="image/png">PNG (lossless)</option>
+        </select>
+      </label>
+
+      <label>
+        Quality: <span id="qualityLabel">0.8</span>
+        <input id="quality" type="range" min="0.1" max="1" step="0.05" value="0.8" />
+      </label>
+
+      <label>
+        Max width (px):
+        <input id="maxWidth" type="number" min="0" placeholder="auto" />
+      </label>
+
+      <button id="compressBtn">Compress</button>
+    </section>
+
+    
+    <section class="preview">
+      <div class="pane">
+        <h2>Original</h2>
+        <img id="origPreview" alt="original preview" />
+        <div id="origInfo" class="info"></div>
+      </div>
+
+      <div class="pane">
+        <h2>Compressed</h2>
+        <img id="outPreview" alt="compressed preview" />
+        <div id="outInfo" class="info"></div>
+        <a id="downloadBtn" class="btn" download>Download</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      All compression happens locally in your browser.
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
