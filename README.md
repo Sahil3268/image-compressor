@@ -7,7 +7,7 @@ This application allows users to compress and resize images directly in their br
 
 ## 🚀 Live Features
 
-- 📂 Drag & Drop Image Upload
+- 📂 Drag & Drop Image Upload(https://image-compressor-khaki-ten.vercel.app/)
 - 🎚 Adjustable Quality Slider
 - 📏 Resize Image by Maximum Width
 - 🔄 Convert to JPEG, PNG, or WebP
